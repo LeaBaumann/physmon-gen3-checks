@@ -1,0 +1,72 @@
+# gdb at the two FPEs, event 1031 (scripts/cmds.gdb + catch3.py); paths shortened
+=== SYMPY FPE pc_off=0x614212 ===
+p $_siginfo.si_code -> $1 = 5
+x/3i $pc -> => 0x7ffff6414212:	divsd  %xmm8,%xmm3
+   0x7ffff6414217:	movsd  %xmm7,0x90(%r12)
+   0x7ffff6414221:	movsd  %xmm7,0xb0(%r12)
+info registers mxcsr -> mxcsr          0x1130              [ UE PE DM PM ]
+p $xmm0.v2_double -> $2 = {0, 0}
+p $xmm1.v2_double -> $3 = {-0, 0}
+p $xmm2.v2_double -> $4 = {-3.6574160458624588e+307, 0}
+p $xmm3.v2_double -> $5 = {2, 0}
+p $xmm4.v2_double -> $6 = {-0.00798663807303991, 0.00027819409851375293}
+p $xmm5.v2_double -> $7 = {0.33333333333333337, 0}
+p $xmm6.v2_double -> $8 = {0, 0}
+p $xmm7.v2_double -> $9 = {-0.99996806760032775, 0}
+#0  0x00007ffff6414212 in rk4_vacuum_jac<double, Acts::detail::sympyStep<(Acts::detail::SympyStepMode)0, true>(Acts::SympyStepper const&, Acts::SympyStepper::State&, Acts::Direction, Acts::IVolumeMaterial const*)::{lambda(std::span<double const, 3ul>)#1}>(std::span<double const, 3ul>, std::span<double const, 3ul>, double, double, double, double, double, std::span<double const, 3ul>, Acts::detail::
+#0  0x00007ffff6414212 in rk4_vacuum_jac<double, Acts::detail::sympyStep<(Acts::detail::SympyStepMode)0, true>(Acts::SympyStepper const&, Acts::SympyStepper::State&, Acts::Direction, Acts::IVolumeMaterial const*)::{lambda(std::span<double const, 3ul>)#1}>(std::span<double const, 3ul>, std::span<double const, 3ul>, double, double, double, double, double, std::span<double const, 3ul>, Acts::detail::
+331	  const auto two_over_h = 2/h;
+h = -1.0972248137587377e+308
+initialH -> n/a: No symbol "initialH" in current context.
+errorEstimate -> n/a: No symbol "errorEstimate" in current context.
+nStepTrials -> n/a: No symbol "nStepTrials" in current context.
+stepTolerance -> n/a: No symbol "stepTolerance" in current context.
+qop = <optimized out>
+pabs -> n/a: No symbol "pabs" in current context.
+m -> n/a: No symbol "m" in current context.
+t -> n/a: No symbol "t" in current context.
+state.stepSize -> n/a: There is no member named stepSize.
+state.options.stepSizeCutOff -> n/a: There is no member named options.
+state.pathAccumulated -> n/a: There is no member named pathAccumulated.
+state.nSteps -> n/a: There is no member named nSteps.
+propDir -> n/a: No symbol "propDir" in current context.
+
+Catchpoint 1 (signal SIGFPE), 0x00007ffff6414d82 in Acts::detail::sympyStep<(Acts::detail::SympyStepMode)0, true> (stepper=..., state=..., propDir=..., material=material@entry=0x0) at <acts>/Core/src/Propagator/detail/SympyStepperStepImpl.hpp:203
+203	  const double nextAccuracy = std::abs(h * stepSizeScaling);
+=== SYMPY FPE pc_off=0x614d82 ===
+p $_siginfo.si_code -> $10 = 4
+x/3i $pc -> => 0x7ffff6414d82 <_ZN4Acts6detail9sympyStepILNS0_13SympyStepModeE0ELb1EEENS_6ResultIdSt10error_codeEERKNS_12SympyStepperERNS6_5StateENS_9DirectionEPKNS_15IVolumeMaterialE+5762>:	mulsd  0x8(%rsp),%xmm1
+   0x7ffff6414d88 <_ZN4Acts6detail9sympyStepILNS0_13SympyStepModeE0ELb1EEENS_6ResultIdSt10error_codeEERKNS_12SympyStepperERNS6_5StateENS_9DirectionEPKNS_15IVolumeMaterialE+5768>:	andpd  0x38a170(%rip),%xmm1        # 0x7ffff679ef00
+   0x7ffff6414d90 <_ZN4Acts6detail9sympyStepILNS0_13SympyStepModeE0ELb1EEENS_6ResultIdSt10error_codeEERKNS_12SympyStepperERNS6_5StateENS_9DirectionEPKNS_15IVolumeMaterialE+5776>:	comisd %xmm1,%xmm0
+info registers mxcsr -> mxcsr          0x193a              [ DE OE UE PE DM UM PM ]
+p $xmm0.v2_double -> $11 = {1.0972248137587377e+308, 0}
+p $xmm1.v2_double -> $12 = {4, 0}
+p $xmm2.v2_double -> $13 = {10000, 0}
+p $xmm3.v2_double -> $14 = {0, 0}
+p $xmm4.v2_double -> $15 = {0, 0}
+p $xmm5.v2_double -> $16 = {0.25, 0}
+p $xmm6.v2_double -> $17 = {0, 0}
+p $xmm7.v2_double -> $18 = {-0, 0}
+#0  0x00007ffff6414d82 in Acts::detail::sympyStep<(Acts::detail::SympyStepMode)0, true> (stepper=..., state=..., propDir=..., material=material@entry=0x0) at <acts>/Core/src/Propagator/detail/SympyStepperStepImpl.hpp:203
+#1  0x00007ffff6413304 in Acts::SympyStepper::step (this=<optimized out>, state=..., propDir=..., material=<optimized out>) at <acts>/Core/src/Propagator/SympyStepper.cpp:184
+
+#0  0x00007ffff6414d82 in Acts::detail::sympyStep<(Acts::detail::SympyStepMode)0, true> (stepper=..., state=..., propDir=..., material=material@entry=0x0) at <acts>/Core/src/Propagator/detail/SympyStepperStepImpl.hpp:203
+203	  const double nextAccuracy = std::abs(h * stepSizeScaling);
+h = -1.0972248137587377e+308
+initialH = <optimized out>
+errorEstimate = <optimized out>
+nStepTrials = <optimized out>
+stepTolerance = <optimized out>
+qop = <optimized out>
+pabs = 142.08543560375514
+m = <optimized out>
+t = -3.657416045886112e+307
+state.stepSize = {static kNotSet = 1.7976931348623157e+308, m_values = {_M_elems = {1.7976931348623157e+308, 1.4319515302760697e+308, 1.7976931348623157e+308}}, m_accuracy = 1.0972248137587377e+308}
+state.options.stepSizeCutOff = 0
+state.pathAccumulated = -1.4629664183449837e+308
+state.nSteps = 508
+propDir = {m_value = Acts::Direction::Value::Negative}
+
+
+15:18:19    TrackFitting   INFO      Fitted 0 tracks in 1 events
+15:18:19    TrackFitting   INFO        Average tracks/event : 0

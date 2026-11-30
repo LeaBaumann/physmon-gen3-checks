@@ -10,7 +10,7 @@ here with cause, fix and how to reproduce it.
 | Check | Failure | Cause | Fix | Who |
 |---|---|---|---|---|
 | `linux_physmon` | reference comparisons | Gen1 references | new references after the official map | after the map |
-| `linux_physmon` | `physmon_trackfitting_gsf.py` aborts (ec=1) | 2 unmasked FPEs in the sympy stepper, once each in 10 000 events, only on Gen3 (below) | `// MARK: fpeMask(...)` with a new issue at both lines, or ask Paul | Lea |
+| `linux_physmon` | `physmon_trackfitting_gsf.py` aborts (ec=1) | 2 unmasked FPEs in the sympy stepper, both in event 1031: the GSF backward pass of a badly fitted electron misses its target, leaves the world and is not stopped (`stopAtEndOfWorld = false`, no path limit); its step grows ×4 per step until it overflows ([`gsf_fpe/`](gsf_fpe/README.md)) | mask both FPEs with a new issue; proper stop condition for the backward pass separately (Benjamin) | Lea + Benjamin |
 | `linux_examples_test` | 9 hash failures (`ckf_tracks` ×3, `geant4`, `strip_space_points[odd]`, `truth_tracking_kalman` ×2, `truth_tracking_gsf`, `refitting`) | Gen1 hashes | new hashes after the official map | after the map |
 | `linux_examples_test` | `test_colliderml_truth_tracking[gen1]`: `ThresholdFailure` | the Gen3 seeding selection in `Examples/Configs/odd-seeding-config.json` is used on the Gen1 geometry; Gen3 volume 30 is a Gen1 long-strip volume → `SpacePointMaker` warns "Encountered non-pixel measurement" | `inputs/colliderml_seeding_fix.patch` | Lea (deferred) |
 | `linux_examples_test` | `test_colliderml_truth_tracking[gen3]`: hash missing | no reference yet; the Gen3 value `856c19b5…` is identical to the Gen1 reference | same patch (adds the hash) | Lea (deferred) |
@@ -21,17 +21,20 @@ Not seen in CI yet: nine scripts (including `CI/physmon/physmon_common.py`)
 download the provisional map to the same file
 `$TMPDIR/odd-material-maps-gen3-provisional.json.zst`. Two processes at the same
 time (e.g. `pytest -n 3`) can read a half-written file ("zstd frame is likely
-truncated"; happened locally). Fix: download to a temporary name and
+truncated"; happened locally, also with 4 parallel GSF runs). Fix: download to a temporary name and
 `os.replace` it, or nothing once the map is in the ODD repository.
 
 ## GSF FPEs
 
 `results/gsf_fpe_stacktraces.txt`: FLTUND at `SympyStepperStepImpl.hpp:140`
-(`rk4_vacuum_jac`) and FLTOVF at `:203` (`calcStepSizeScaling`,
-`stepTolerance / errorEstimate`; the result is clamped to [0.25, 4]
-afterwards), both from `GaussianSumFitter` → `MultiStepperLoop::step`. Both are
-harmless. The same code runs on Gen1; on Gen3 one step happens to hit this
-corner case. Masks are declared in the source, e.g.
+(the inlined kernel `rk4_vacuum_jac`, `2/h`) and FLTOVF at `:203`
+(`std::abs(h * stepSizeScaling)`), both from `GaussianSumFitter` →
+`MultiStepperLoop::step`. Cause, gdb output and reproduction:
+[`gsf_fpe/`](gsf_fpe/README.md). (An earlier note here attributed `:203` to
+`stepTolerance / errorEstimate`; gdb shows it is the product with the step
+length.)
+
+Masks are declared in the source, e.g.
 `Core/include/Acts/TrackFitting/detail/GsfComponentMerging.hpp:202`;
 `CI/check_fpe_masks.py` checks that the issue number exists.
 

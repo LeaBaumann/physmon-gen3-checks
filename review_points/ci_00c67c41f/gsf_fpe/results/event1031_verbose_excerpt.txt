@@ -1,0 +1,115 @@
+# physmon_trackfitting_gsf.py, Gen3 @ 00c67c41f, event 1031 only, logLevel VERBOSE (excerpt; paths shortened to <acts>)
+# 1) backward pass: mean position per GSF step, navigator volume changes, end of world
+15:19:36    GSFFuncGSF     VERBOSE   | Gsf: Do backward propagation |
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 0 at mean position 189.876 38.1981 -2947.5 with direction -0.00585792 -0.00543612   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 0 at mean position  190.682  38.8989 -2813.86 with direction -0.00619536 -0.00504818   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 1 at mean position   191.53   39.546 -2680.32 with direction -0.00650694 -0.00463966   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 2 at mean position  192.42 40.1385 -2546.5 with direction  -0.0067922 -0.00421101   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 3 at mean position   193.35   40.674 -2412.24 with direction -0.00705006 -0.00376342   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 4 at mean position  194.316  41.1503 -2277.39 with direction -0.00727939 -0.00329805   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 5 at mean position 195.317 41.5649 -2141.8 with direction -0.00747905  -0.0028161   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 6 at mean position  196.35 41.9155 -2005.3 with direction -0.00764787 -0.00231877   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 7 at mean position  197.412  42.1996 -1867.68 with direction -0.00778463 -0.00180726   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 8 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 9 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 10 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 11 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 12 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 13 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   PST (vol=55) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 14 at mean position  197.537  42.2279 -1851.71 with direction -0.00779829 -0.00174736   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 15 at mean position  198.628  42.4343 -1712.77 with direction -0.00789766 -0.00122212   -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 16 at mean position  199.512  42.5469 -1601.22 with direction  -0.00795189 -0.000796326    -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 17 at mean position  199.514  42.5471 -1600.99 with direction  -0.00795197 -0.000795467    -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 18 at mean position  199.514  42.5471 -1600.99 with direction  -0.00795197 -0.000795467    -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 19 at mean position  199.514  42.5471 -1600.99 with direction  -0.00795197 -0.000795467    -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   Tracker::Gap2 (vol=9) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 20 at mean position  199.514  42.5471 -1600.99 with direction  -0.00795197 -0.000795467    -0.999968 and momentum 1.86786 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 21 at mean position  200.678  42.6227 -1455.02 with direction -0.00798795 -0.00024333   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 22 at mean position  201.845  42.6179 -1308.99 with direction -0.00798565 0.000309888   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 23 at mean position  203.006  42.5325 -1163.24 with direction -0.00794519  0.00086058   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 24 at mean position  204.142  42.3702 -1019.64 with direction -0.00786823  0.00139911   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 25 at mean position   205.25  42.1345 -877.864 with direction -0.00775649  0.00192446   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 26 at mean position  206.328  41.8287 -737.626 with direction -0.00761148  0.00243557   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 27 at mean position 222.724 40.9436 1323.98 with direction -0.00776747  0.00187962   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 28 at mean position 225.857 40.1077 1729.67 with direction -0.00767117  0.00224047   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 29 at mean position 228.926 39.1334 2132.63 with direction -0.00755894  0.00259404   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 30 at mean position 231.929 38.0249 2533.18 with direction -0.00743124  0.00293995   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 31 at mean position 234.862 36.7859  2931.6 with direction -0.00728852  0.00327782   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 32 at mean position 235.161 36.6507 2972.66 with direction -0.00727293  0.00331226   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   ShortStripEndcapP::Gap7 (vol=84) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 33 at mean position 235.161 36.6505 2972.72 with direction -0.00727291  0.00331231   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 34 at mean position 235.308 36.5832 2992.97 with direction -0.00726516  0.00332926   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 35 at mean position 235.422 36.5311 3008.62 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 36 at mean position 235.508 36.4914 3020.53 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 37 at mean position 235.854 36.3328 3068.14 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 38 at mean position 236.478 36.0467    3154 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   TrackerZ::Gap3 (vol=5) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 39 at mean position 236.478 36.0467    3154 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   CaloMaterialCollectorDiscP (vol=124) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 40 at mean position 236.594 35.9934    3170 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   TrackerZ::Gap4 (vol=6) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 41 at mean position 236.667 35.9601    3180 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   World (vol=125) | Volume updated.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 42 at mean position 242.624 33.2282    4000 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncNavig   VERBOSE   No Volume | No more volume to progress to, stopping navigation.
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 43 at mean position 242.769 33.1616    4020 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 44 at mean position 242.769 33.1616    4020 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 45 at mean position   315.411 -0.152876   14019.7 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 46 at mean position  605.977 -133.411  54018.4 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 47 at mean position  1768.24 -666.443   214013 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 48 at mean position  6417.31 -2798.57   853993 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 49 at mean position     25013.6    -11327.1 3.41391e+06 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 50 at mean position     99398.6    -45441.1 1.36536e+07 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 51 at mean position      396939     -181897 5.46123e+07 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 52 at mean position  1.5871e+06     -727722 2.18447e+08 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 53 at mean position  6.34774e+06 -2.91102e+06  8.73786e+08 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 54 at mean position  2.53903e+07 -1.16442e+07  3.49514e+09 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 55 at mean position 1.01561e+08 -4.6577e+07 1.39806e+10 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 56 at mean position  4.06242e+08 -1.86308e+08  5.59223e+10 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 57 at mean position  1.62497e+09 -7.45232e+08  2.23689e+11 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 58 at mean position  6.49986e+09 -2.98093e+09  8.94756e+11 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 59 at mean position  2.59995e+10 -1.19237e+10  3.57903e+12 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 60 at mean position  1.03998e+11 -4.76949e+10  1.43161e+13 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 61 at mean position  4.15991e+11 -1.90779e+11  5.72644e+13 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 62 at mean position  1.66396e+12 -7.63118e+11  2.29058e+14 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 63 at mean position  6.65586e+12 -3.05247e+12   9.1623e+14 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 64 at mean position  2.66234e+13 -1.22099e+13  3.66492e+15 with direction -0.00726416  0.00333145   -0.999968 and momentum 7.92924 and charge -1
+
+# 2) component states just before and after crossing z = 0 (spread along z, statuses)
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 26 at mean position  206.328  41.8287 -737.626 with direction -0.00761148  0.00243557   -0.999968 and momentum 1.89694 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Propagation is in backward mode
+15:19:36    GSFFuncGSFAc   VERBOSE     #0 pos: 233.987 43.5206 2714.34, dir: -0.00798857 0.000215531   -0.999968, weight: 0.00020953, status: onSurface, qop: -0.0294248, det(cov): 66471.6
+15:19:36    GSFFuncGSFAc   VERBOSE     #1 pos: 217.423 39.7456 651.844, dir: -0.00768095  0.00220238   -0.999968, weight: 0.000219163, status: reachable, qop: -0.14523, det(cov): 935561
+15:19:36    GSFFuncGSFAc   VERBOSE     #2 pos:  206.383   41.679 -732.196, dir: -0.00758488  0.00251663   -0.999968, weight: 0.00677698, status: reachable, qop: -0.521143, det(cov): 79681.8
+15:19:36    GSFFuncGSFAc   VERBOSE     #3 pos: 233.888 44.0526 2706.43, dir: -0.00799107 9.67731e-05   -0.999968, weight: 0.0212813, status: onSurface, qop: -0.0288511, det(cov): 8927.18
+15:19:36    GSFFuncGSFAc   VERBOSE     #4 pos: 219.532 41.6369 915.202, dir: -0.00784734  0.00151189   -0.999968, weight: 0.0678562, status: reachable, qop: -0.128087, det(cov): 28322.6
+15:19:36    GSFFuncGSFAc   VERBOSE     #5 pos:  206.983  41.8029 -655.511, dir: -0.0076389 0.00234814  -0.999968, weight: 0.187942, status: reachable, qop: -0.467897, det(cov): 16348.6
+15:19:36    GSFFuncGSFAc   VERBOSE     #6 pos:  209.445  41.6014 -344.861, dir: -0.00765967   0.0022795   -0.999968, weight: 0.215339, status: reachable, qop: -0.344132, det(cov): 63072.9
+15:19:36    GSFFuncGSFAc   VERBOSE     #7 pos:  206.328  41.8287 -737.626, dir: -0.00761148  0.00243557   -0.999968, weight: 0.500376, status: reachable, qop: -0.527165, det(cov): 7718.23
+15:19:36    GSFFuncGSFAc   VERBOSE   Gsf step 27 at mean position 222.724 40.9436 1323.98 with direction -0.00776747  0.00187962   -0.999968 and momentum 7.80719 and charge -1
+15:19:36    GSFFuncGSFAc   VERBOSE   Propagation is in backward mode
+15:19:36    GSFFuncGSFAc   VERBOSE     #0 pos: 233.987 43.5206 2714.34, dir: -0.00798857 0.000215531   -0.999968, weight: 0.00233938, status: onSurface, qop: -0.0294248, det(cov): 66471.6
+15:19:36    GSFFuncGSFAc   VERBOSE     #1 pos: 220.221 38.8701 1018.83, dir: -0.00756659  0.00256791   -0.999968, weight: 0.00244694, status: reachable, qop: -0.14523, det(cov): 935561
+15:19:36    GSFFuncGSFAc   VERBOSE     #2 pos: 233.888 44.0526 2706.43, dir: -0.00799107 9.67731e-05   -0.999968, weight: 0.237604, status: onSurface, qop: -0.0288511, det(cov): 8927.18
+15:19:36    GSFFuncGSFAc   VERBOSE     #3 pos: 222.724 40.9436 1323.98, dir: -0.00776747  0.00187962   -0.999968, weight: 0.757609, status: reachable, qop: -0.128087, det(cov): 28322.6
+
+# 3) runaway steps after leaving the world (first 12)
+Performed step (first component): -2.56e+06
+Performed step (first component): -1.024e+07
+Performed step (first component): -4.096e+07
+Performed step (first component): -1.6384e+08
+Performed step (first component): -6.5536e+08
+Performed step (first component): -2.62144e+09
+Performed step (first component): -1.04858e+10
+Performed step (first component): -4.1943e+10
+Performed step (first component): -1.67772e+11
+Performed step (first component): -6.71089e+11
+Performed step (first component): -2.68435e+12
+Performed step (first component): -1.07374e+13
+
+# 4) end
+15:19:36    TrackFitting   DEBUG     Fit failed for track 0 with error: PropagatorError:4, Propagation stopped before it reached the target surface
+15:19:36    Sequencer      INFO      FPE of type FLTUND exceeded configured per-event threshold of 0 (mask: NONE) (seen: 1 FPEs)
+15:19:36    Sequencer      INFO      FPE of type FLTOVF exceeded configured per-event threshold of 0 (mask: NONE) (seen: 1 FPEs)
+15:19:36    TrackFitting   INFO        Average tracks/event : 0
