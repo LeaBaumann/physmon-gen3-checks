@@ -15,7 +15,7 @@ here with cause, fix and how to reproduce it.
 | `linux_examples_test` | `test_colliderml_truth_tracking[gen1]`: `ThresholdFailure` | the Gen3 seeding selection in `Examples/Configs/odd-seeding-config.json` is used on the Gen1 geometry; Gen3 volume 30 is a Gen1 long-strip volume → `SpacePointMaker` warns "Encountered non-pixel measurement" | `inputs/colliderml_seeding_fix.patch` | Lea (deferred) |
 | `linux_examples_test` | `test_colliderml_truth_tracking[gen3]`: hash missing | no reference yet; the Gen3 value `856c19b5…` is identical to the Gen1 reference | same patch (adds the hash) | Lea (deferred) |
 | `linux_examples_test`, `lcg_*` | `test_fit_backends_agree[gaussian_with_outliers]`: "no bin where both root and scipy succeeded" | flaky upstream test (#5848), synthetic data without geometry; fails in a different job each run | see below | upstream |
-| `gnn_gpu` | `test_gnn_module_map[gpu-*]`: hash | 0 tracks: module map and model in the CI model storage are built for Gen1 module IDs | pin the test to Gen1 (needs Gen1 seeding, strip and digi configs) or a new Gen3 module map/model | Paul / maintainers |
+| `gnn_gpu` | `test_gnn_module_map[gpu-*]`: hash | 0 tracks: the module map in the CI model storage stores Gen1 geometry IDs (the model uses only positions) | module map with the IDs mapped to Gen3, model unchanged: [`gnn_module_map_v03/`](../../gnn_module_map_v03/README.md); hosting on acts.web.cern.ch by Benjamin, then new URL/hash in `download_models.sh` and new test hashes | Lea + Benjamin |
 
 Not seen in CI yet: nine scripts (including `CI/physmon/physmon_common.py`)
 download the provisional map to the same file
