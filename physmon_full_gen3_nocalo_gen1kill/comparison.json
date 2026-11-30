@@ -1,0 +1,563 @@
+[
+ {
+  "title": "Particles fatras",
+  "report": "html/simulation/particles_fatras.html",
+  "histograms": 20,
+  "old_failed": 19,
+  "new_failed": 12,
+  "fixed": [
+   "outcome",
+   "px",
+   "py",
+   "pz",
+   "q",
+   "vx",
+   "vy"
+  ],
+  "broke": []
+ },
+ {
+  "title": "Particles geant4",
+  "report": "html/simulation/particles_geant4.html",
+  "histograms": 20,
+  "old_failed": 20,
+  "new_failed": 0,
+  "fixed": [
+   "e_loss",
+   "eta",
+   "m",
+   "number_of_hits",
+   "outcome",
+   "p",
+   "phi",
+   "pt",
+   "px",
+   "py",
+   "pz",
+   "q",
+   "q_over_p",
+   "theta",
+   "total_l0",
+   "total_x0",
+   "vt",
+   "vx",
+   "vy",
+   "vz"
+  ],
+  "broke": []
+ },
+ {
+  "title": "Particles ttbar",
+  "report": "html/simulation/particles_ttbar.html",
+  "histograms": 17,
+  "old_failed": 0,
+  "new_failed": 0,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Vertices ttbar",
+  "report": "html/simulation/vertices_ttbar.html",
+  "histograms": 6,
+  "old_failed": 0,
+  "new_failed": 0,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Truth tracking (KF)",
+  "report": "html/trackfitting_kf/performance_trackfitting.html",
+  "histograms": 234,
+  "old_failed": 6,
+  "new_failed": 6,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Truth tracking (GSF)",
+  "report": "html/trackfitting_gsf/performance_trackfitting.html",
+  "missing": "old"
+ },
+ {
+  "title": "Truth tracking (GX2F)",
+  "report": "html/trackfitting_gx2f/performance_trackfitting.html",
+  "histograms": 234,
+  "old_failed": 5,
+  "new_failed": 5,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Truth tracking (KF refit)",
+  "report": "html/trackrefitting_kf/performance_trackrefitting.html",
+  "histograms": 234,
+  "old_failed": 5,
+  "new_failed": 5,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Truth tracking (GSF refit)",
+  "report": "html/trackrefitting_gsf/performance_trackrefitting.html",
+  "histograms": 234,
+  "old_failed": 64,
+  "new_failed": 63,
+  "fixed": [
+   "reswidth_qopt_vs_eta_phi"
+  ],
+  "broke": []
+ },
+ {
+  "title": "CKF finding performance | trackfinding | single muon | truth smeared seeding",
+  "report": "html/trackfinding_1muon/truth_smeared/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 2,
+  "new_failed": 2,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | single muon | truth smeared seeding",
+  "report": "html/trackfinding_1muon/truth_smeared/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 44,
+  "new_failed": 45,
+  "fixed": [],
+  "broke": [
+   "reswidth_qopt_vs_pT"
+  ]
+ },
+ {
+  "title": "CKF track summary | trackfinding | single muon | truth smeared seeding",
+  "report": "html/trackfinding_1muon/truth_smeared/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 18,
+  "new_failed": 18,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Seeding trackfinding | single muon | truth estimated seeding",
+  "report": "html/trackfinding_1muon/truth_estimated/performance_seeding.html",
+  "histograms": 47,
+  "old_failed": 0,
+  "new_failed": 0,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF finding performance | trackfinding | single muon | truth estimated seeding",
+  "report": "html/trackfinding_1muon/truth_estimated/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 2,
+  "new_failed": 2,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | single muon | truth estimated seeding",
+  "report": "html/trackfinding_1muon/truth_estimated/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 36,
+  "new_failed": 37,
+  "fixed": [],
+  "broke": [
+   "resmean_phi_vs_eta_phi"
+  ]
+ },
+ {
+  "title": "CKF track summary | trackfinding | single muon | truth estimated seeding",
+  "report": "html/trackfinding_1muon/truth_estimated/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 18,
+  "new_failed": 18,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Seeding trackfinding | single muon | default seeding",
+  "report": "html/trackfinding_1muon/seeded/performance_seeding.html",
+  "histograms": 47,
+  "old_failed": 1,
+  "new_failed": 1,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF finding performance | trackfinding | single muon | default seeding",
+  "report": "html/trackfinding_1muon/seeded/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 2,
+  "new_failed": 2,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | single muon | default seeding",
+  "report": "html/trackfinding_1muon/seeded/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 46,
+  "new_failed": 46,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF track summary | trackfinding | single muon | default seeding",
+  "report": "html/trackfinding_1muon/seeded/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 19,
+  "new_failed": 19,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Seeding trackfinding | single muon | orthogonal seeding",
+  "report": "html/trackfinding_1muon/orthogonal/performance_seeding.html",
+  "histograms": 47,
+  "old_failed": 1,
+  "new_failed": 1,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF finding performance | trackfinding | single muon | orthogonal seeding",
+  "report": "html/trackfinding_1muon/orthogonal/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 2,
+  "new_failed": 2,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | single muon | orthogonal seeding",
+  "report": "html/trackfinding_1muon/orthogonal/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 42,
+  "new_failed": 42,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF track summary | trackfinding | single muon | orthogonal seeding",
+  "report": "html/trackfinding_1muon/orthogonal/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 19,
+  "new_failed": 19,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Seeding trackfinding | single muon | GBTS seeding",
+  "report": "html/trackfinding_1muon/gbts/performance_seeding.html",
+  "histograms": 47,
+  "old_failed": 0,
+  "new_failed": 0,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF finding performance | trackfinding | single muon | GBTS seeding",
+  "report": "html/trackfinding_1muon/gbts/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 2,
+  "new_failed": 2,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | single muon | GBTS seeding",
+  "report": "html/trackfinding_1muon/gbts/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 35,
+  "new_failed": 35,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "CKF track summary | trackfinding | single muon | GBTS seeding",
+  "report": "html/trackfinding_1muon/gbts/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 20,
+  "new_failed": 20,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Seeding trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_seeding.html",
+  "histograms": 47,
+  "old_failed": 0,
+  "new_failed": 1,
+  "fixed": [],
+  "broke": [
+   "duplicationRatio_vs_pT"
+  ]
+ },
+ {
+  "title": "CKF finding performance | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 7,
+  "new_failed": 5,
+  "fixed": [
+   "nHoles_vs_pT",
+   "nOutliers_vs_pT",
+   "purity_vs_eta",
+   "purity_vs_phi"
+  ],
+  "broke": [
+   "completeness_vs_phi",
+   "nOutliers_vs_eta"
+  ]
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 57,
+  "new_failed": 42,
+  "fixed": [
+   "nHoles_vs_pT",
+   "nOutliers_vs_pT",
+   "pull_phi",
+   "pull_phi_vs_pT",
+   "pull_qop",
+   "pull_qop_vs_eta",
+   "pull_qop_vs_pT",
+   "pull_qopt",
+   "pull_qopt_rel",
+   "pull_qopt_rel_vs_eta",
+   "pull_qopt_rel_vs_pT",
+   "pull_qopt_vs_eta",
+   "pull_qopt_vs_pT",
+   "pull_theta",
+   "pull_theta_vs_pT",
+   "pull_z0",
+   "pull_z0_vs_pT",
+   "pullmean_qopt_rel_vs_eta_pT",
+   "pullmean_qopt_vs_eta_pT",
+   "pullwidth_qop_vs_pT",
+   "pullwidth_qopt_rel_vs_pT",
+   "pullwidth_qopt_vs_pT",
+   "res_qopt_rel",
+   "res_qopt_rel_vs_pT",
+   "resmean_qopt_rel_vs_eta_pT",
+   "resmean_t_vs_eta_pT",
+   "reswidth_qopt_rel_vs_pT",
+   "reswidth_t_vs_eta_pT"
+  ],
+  "broke": [
+   "nOutliers_vs_eta",
+   "pull_t",
+   "pullmean_qopt_rel_vs_pT",
+   "pullmean_qopt_vs_pT",
+   "pullwidth_t_vs_pT",
+   "res_d0",
+   "res_phi",
+   "resmean_qopt_rel_vs_pT",
+   "resmean_t_vs_pT",
+   "resmean_theta_vs_pT",
+   "reswidth_qopt_vs_eta",
+   "reswidth_theta_vs_pT",
+   "reswidth_z0_vs_pT"
+  ]
+ },
+ {
+  "title": "CKF track summary | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 23,
+  "new_failed": 23,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "Ambisolver finding performance | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_finding_ckf_ambi.html",
+  "histograms": 47,
+  "old_failed": 6,
+  "new_failed": 9,
+  "fixed": [
+   "completeness_vs_pT",
+   "nHoles_vs_pT"
+  ],
+  "broke": [
+   "nOutliers_vs_eta",
+   "nOutliers_vs_pT",
+   "nStates_vs_pT",
+   "purity_vs_eta",
+   "purity_vs_phi"
+  ]
+ },
+ {
+  "title": "IVF notime | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_vertexing_ivf_notime.html",
+  "histograms": 71,
+  "old_failed": 38,
+  "new_failed": 39,
+  "fixed": [
+   "trk_pullTheta"
+  ],
+  "broke": [
+   "covXZ",
+   "covYY"
+  ]
+ },
+ {
+  "title": "AMVF gauss notime | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_vertexing_amvf_gauss_notime.html",
+  "histograms": 71,
+  "old_failed": 24,
+  "new_failed": 23,
+  "fixed": [
+   "resX",
+   "resY",
+   "trk_pullTheta"
+  ],
+  "broke": [
+   "covZZ",
+   "trk_pullPhiFitted"
+  ]
+ },
+ {
+  "title": "AMVF grid time | trackfinding | 4 muon x 50 vertices | default seeding",
+  "report": "html/trackfinding_4muon_50vertices/performance_vertexing_amvf_grid_time.html",
+  "histograms": 71,
+  "old_failed": 23,
+  "new_failed": 21,
+  "fixed": [
+   "covZT",
+   "pullZ",
+   "trk_pullTheta"
+  ],
+  "broke": [
+   "covYY"
+  ]
+ },
+ {
+  "title": "Seeding trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_seeding.html",
+  "histograms": 47,
+  "old_failed": 3,
+  "new_failed": 4,
+  "fixed": [
+   "fakeRatio_vs_pT"
+  ],
+  "broke": [
+   "completeness_vs_eta",
+   "duplicationRatio_vs_phi"
+  ]
+ },
+ {
+  "title": "CKF finding performance | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_finding_ckf.html",
+  "histograms": 47,
+  "old_failed": 6,
+  "new_failed": 8,
+  "fixed": [],
+  "broke": [
+   "completeness_vs_eta",
+   "purity_vs_eta"
+  ]
+ },
+ {
+  "title": "CKF fitting performance | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_fitting_ckf.html",
+  "histograms": 234,
+  "old_failed": 118,
+  "new_failed": 124,
+  "fixed": [
+   "pullmean_t_vs_eta_phi",
+   "pullwidth_t_vs_eta",
+   "res_qopt_rel_vs_eta_pT",
+   "res_theta_vs_eta_phi",
+   "reswidth_qop_vs_eta",
+   "reswidth_qop_vs_pT",
+   "reswidth_qopt_vs_pT",
+   "reswidth_theta_vs_pT"
+  ],
+  "broke": [
+   "nHoles_vs_eta",
+   "nMeasurements_vs_eta",
+   "nOutliers_vs_eta",
+   "pullmean_phi_vs_eta_phi",
+   "pullmean_t_vs_eta_pT",
+   "pullwidth_phi_vs_pT",
+   "pullwidth_theta_vs_pT",
+   "res_t",
+   "res_t_vs_pT",
+   "resmean_phi_vs_eta_phi",
+   "resmean_t_vs_eta",
+   "reswidth_theta_vs_eta",
+   "reswidth_theta_vs_eta_pT",
+   "reswidth_z0_vs_eta"
+  ]
+ },
+ {
+  "title": "CKF track summary | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/tracksummary_ckf.html",
+  "histograms": 55,
+  "old_failed": 46,
+  "new_failed": 48,
+  "fixed": [],
+  "broke": [
+   "nHoles",
+   "trackClassification"
+  ]
+ },
+ {
+  "title": "Ambisolver finding performance | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_finding_ckf_ambi.html",
+  "histograms": 47,
+  "old_failed": 8,
+  "new_failed": 8,
+  "fixed": [],
+  "broke": []
+ },
+ {
+  "title": "ML Ambisolver | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_finding_ckf_ml_solver.html",
+  "histograms": 47,
+  "old_failed": 8,
+  "new_failed": 9,
+  "fixed": [],
+  "broke": [
+   "trackeff_vs_eta_ptRange_0"
+  ]
+ },
+ {
+  "title": "AMVF gauss notime | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_vertexing_amvf_gauss_notime.html",
+  "histograms": 71,
+  "old_failed": 35,
+  "new_failed": 37,
+  "fixed": [],
+  "broke": [
+   "nRecoVtx",
+   "recoOverTrue"
+  ]
+ },
+ {
+  "title": "AMVF grid time | trackfinding | ttbar with 200 pileup | default seeding",
+  "report": "html/trackfinding_ttbar_pu200/performance_vertexing_amvf_grid_time.html",
+  "histograms": 71,
+  "old_failed": 40,
+  "new_failed": 39,
+  "fixed": [
+   "trk_recoQOverPFitted",
+   "truthPrimaryVertexDensity"
+  ],
+  "broke": [
+   "trk_pullPhi"
+  ]
+ },
+ {
+  "title": "Comparison - Truth tracking (GX2F vs KF)",
+  "report": "html/trackfitting_gx2f_vs_kf/performance_trackfitting.html",
+  "histograms": 234,
+  "old_failed": 0,
+  "new_failed": 0,
+  "fixed": [],
+  "broke": []
+ }
+]

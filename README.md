@@ -19,6 +19,7 @@ output.
 | ttbar track errors | +8–12 % with unchanged pulls: multiple scattering in the different Gen3 map | [review_points/ §3](review_points/README.md#3-ttbar-track-errors-change-pulls-do-not) |
 | ttbar purity at \|η\| > 3 | ~55 tracks; matched tracks unchanged, Gen3 has more duplicates (~0.7 % lower purity); neither the collector nor the material on both disc faces is the cause | [review_points/ §4](review_points/README.md#4-ttbar-purity-at-the-acceptance-edge), [one-face test](review_points/followup_2026-11-25_oneface/README.md) |
 | 1muon CKF, other failures | renumbered IDs, errors as in §3, strict ResidualCheck | [review_points/ §5](review_points/README.md#5-1muon-ckf-remaining-failures-not-raised-in-the-review) |
+| Full physmon without calorimeter material and with the Gen1 kill volume | Geant4 0/20 failed (before 20/20), Fatras 12/20 (before 19/20); reconstruction unchanged | [physmon_full_gen3_nocalo_gen1kill/](physmon_full_gen3_nocalo_gen1kill/README.md) |
 | CI at `00c67c41f` | remaining red checks with cause, fix and who can fix them (GSF FPEs, ColliderML, GNN, flaky fit test) | [review_points/ci_00c67c41f/](review_points/ci_00c67c41f/README.md) |
 
 ![Fatras: Gen1 vs Gen3 with and without collector material](plots/overlay_fatras.png)
@@ -31,11 +32,12 @@ output.
 | `0_gen1_local/` … `3_gen3_no_collector_material_gen1_kill_volume/` | the four simulation variants (ntuples, histograms, histcmp reports) |
 | `reference/` | Gen1 CI reference histograms of the simulation |
 | `inputs/` | patches of the simulation variants and `vacuum_collector.jq` |
-| `plots/`, `scripts/` | overlay plots of the simulation variants and `overlay_simulation.py` |
+| `plots/`, `scripts/` | overlay plots of the simulation variants, `overlay_simulation.py`, `compare_physmon_runs.py` |
 | [`nstates/`](nstates/README.md) | number of track states in the track-fitting workflows |
 | [`review_points/`](review_points/README.md) | review points 1–5 of PR #6273 |
 | [`review_points/followup_2026-11-23/`](review_points/followup_2026-11-23/README.md) | follow-up of points 1, 3, 4, 5 (forward muons/electrons, 1muon track by track, material per region, residual binning) |
 | [`review_points/followup_2026-11-25_oneface/`](review_points/followup_2026-11-25_oneface/README.md) | material on one endcap disc face only |
+| [`physmon_full_gen3_nocalo_gen1kill/`](physmon_full_gen3_nocalo_gen1kill/README.md) | complete physmon at `00c67c41f` with both changes, compared histogram by histogram with the CI run |
 | [`review_points/ci_00c67c41f/`](review_points/ci_00c67c41f/README.md) | CI failures at `00c67c41f` |
 
 ## Common setup

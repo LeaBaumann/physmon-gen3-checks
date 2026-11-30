@@ -1,0 +1,4 @@
+# spyral-label: CKF muon 50
+# spyral-cmd: python3 CI/physmon/workflows/physmon_trackfinding_4muon_50vertices.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/trackfinding_4muon_50vertices
+time,rss,vms
+10.76,3214139392,0

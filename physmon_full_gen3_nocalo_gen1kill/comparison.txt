@@ -1,0 +1,46 @@
+  old   new    of  fixed  broke  report
+   19    12    20      7      0  Particles fatras
+   20     0    20     20      0  Particles geant4
+    0     0    17      0      0  Particles ttbar
+    0     0     6      0      0  Vertices ttbar
+    6     6   234      0      0  Truth tracking (KF)
+    -     -     -      -      -  Truth tracking (GSF) (report missing in old)
+    5     5   234      0      0  Truth tracking (GX2F)
+    5     5   234      0      0  Truth tracking (KF refit)
+   64    63   234      1      0  Truth tracking (GSF refit)
+    2     2    47      0      0  CKF finding performance | trackfinding | single muon | truth smeared seeding
+   44    45   234      0      1  CKF fitting performance | trackfinding | single muon | truth smeared seeding
+   18    18    55      0      0  CKF track summary | trackfinding | single muon | truth smeared seeding
+    0     0    47      0      0  Seeding trackfinding | single muon | truth estimated seeding
+    2     2    47      0      0  CKF finding performance | trackfinding | single muon | truth estimated seeding
+   36    37   234      0      1  CKF fitting performance | trackfinding | single muon | truth estimated seeding
+   18    18    55      0      0  CKF track summary | trackfinding | single muon | truth estimated seeding
+    1     1    47      0      0  Seeding trackfinding | single muon | default seeding
+    2     2    47      0      0  CKF finding performance | trackfinding | single muon | default seeding
+   46    46   234      0      0  CKF fitting performance | trackfinding | single muon | default seeding
+   19    19    55      0      0  CKF track summary | trackfinding | single muon | default seeding
+    1     1    47      0      0  Seeding trackfinding | single muon | orthogonal seeding
+    2     2    47      0      0  CKF finding performance | trackfinding | single muon | orthogonal seeding
+   42    42   234      0      0  CKF fitting performance | trackfinding | single muon | orthogonal seeding
+   19    19    55      0      0  CKF track summary | trackfinding | single muon | orthogonal seeding
+    0     0    47      0      0  Seeding trackfinding | single muon | GBTS seeding
+    2     2    47      0      0  CKF finding performance | trackfinding | single muon | GBTS seeding
+   35    35   234      0      0  CKF fitting performance | trackfinding | single muon | GBTS seeding
+   20    20    55      0      0  CKF track summary | trackfinding | single muon | GBTS seeding
+    0     1    47      0      1  Seeding trackfinding | 4 muon x 50 vertices | default seeding
+    7     5    47      4      2  CKF finding performance | trackfinding | 4 muon x 50 vertices | default seeding
+   57    42   234     28     13  CKF fitting performance | trackfinding | 4 muon x 50 vertices | default seeding
+   23    23    55      0      0  CKF track summary | trackfinding | 4 muon x 50 vertices | default seeding
+    6     9    47      2      5  Ambisolver finding performance | trackfinding | 4 muon x 50 vertices | default seeding
+   38    39    71      1      2  IVF notime | trackfinding | 4 muon x 50 vertices | default seeding
+   24    23    71      3      2  AMVF gauss notime | trackfinding | 4 muon x 50 vertices | default seeding
+   23    21    71      3      1  AMVF grid time | trackfinding | 4 muon x 50 vertices | default seeding
+    3     4    47      1      2  Seeding trackfinding | ttbar with 200 pileup | default seeding
+    6     8    47      0      2  CKF finding performance | trackfinding | ttbar with 200 pileup | default seeding
+  118   124   234      8     14  CKF fitting performance | trackfinding | ttbar with 200 pileup | default seeding
+   46    48    55      0      2  CKF track summary | trackfinding | ttbar with 200 pileup | default seeding
+    8     8    47      0      0  Ambisolver finding performance | trackfinding | ttbar with 200 pileup | default seeding
+    8     9    47      0      1  ML Ambisolver | trackfinding | ttbar with 200 pileup | default seeding
+   35    37    71      0      2  AMVF gauss notime | trackfinding | ttbar with 200 pileup | default seeding
+   40    39    71      2      1  AMVF grid time | trackfinding | ttbar with 200 pileup | default seeding
+    0     0   234      0      0  Comparison - Truth tracking (GX2F vs KF)

@@ -1,0 +1,4 @@
+# spyral-label: Truth Tracking GX2F
+# spyral-cmd: python3 CI/physmon/workflows/physmon_trackfitting_gx2f.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/trackfitting_gx2f
+time,rss,vms
+14.07,3212021760,0

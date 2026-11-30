@@ -1,0 +1,339 @@
+DD4hep           WARN  ++ STD conditions NOT defined by client. NTP defaults taken.
+Detector         WARN  +++ Object 'compact_checksum' is already defined. New value will be ignored
+Detector         WARN  +++ Object 'compact_checksum' is already defined. New value will be ignored
+Detector         WARN  +++ Object 'compact_checksum' is already defined. New value will be ignored
+17:24:58    DD4hepDetect   INFO      OpenDataDetector construct
+17:24:58    DD4hepDetect   INFO      Beampipe element found: BeamPipe
+17:24:58    DD4hepDetect   INFO      Converting barrel-endcap assembly from element: Pixels
+17:24:58    DD4hepDetect   INFO      Converting barrel-endcap assembly from element: ShortStrips
+17:24:58    DD4hepDetect   INFO      Converting barrel-endcap assembly from element: LongStrips
+17:24:58    DD4hepDetect   INFO      [Root]: Building tracking geometry from blueprint tree
+17:24:59    Sequencer      INFO      Create Sequencer with -1 threads
+17:24:59    Sequencer      INFO      FPE tracking is disabled based on environment variable ACTS_SEQUENCER_DISABLE_FPEMON
+17:24:59    Sequencer      INFO      Add Reader 'EventGenerator'
+17:24:59    Sequencer      INFO      -> OutputEvent 'particle_gun_event':
+17:24:59    Sequencer      INFO         shared_ptr<HepMC3::GenEvent>
+17:24:59    Sequencer      INFO      Add Algorithm 'HepMC3InputConverter'
+17:24:59    Sequencer      INFO      <- InputEvent 'particle_gun_event':
+17:24:59    Sequencer      INFO         shared_ptr<HepMC3::GenEvent>
+17:24:59    Sequencer      INFO      -> OutputParticles 'particles_generated':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      -> OutputVertices 'vertices_generated':
+17:24:59    Sequencer      INFO         flat_set<SimVertex, detail::CompareVertexId, void>
+17:24:59    Sequencer      INFO      Key 'particles_generated' aliased to 'particles'
+17:24:59    Sequencer      INFO      Key 'vertices_generated' aliased to 'vertices_truth'
+17:24:59    Sequencer      INFO      Key 'particles_generated' aliased to 'particles_generated_selected'
+17:24:59    Sequencer      INFO      Add Writer 'RootParticleWriter'
+17:24:59    Sequencer      INFO      <- InputHandle 'particles_generated':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      Add Writer 'RootVertexWriter'
+17:24:59    Sequencer      INFO      <- InputHandle 'vertices_generated':
+17:24:59    Sequencer      INFO         flat_set<SimVertex, detail::CompareVertexId, void>
+17:24:59    Sequencer      INFO      Add Algorithm 'FatrasSimulation'
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_generated_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      -> OutputSimHits 'simhits':
+17:24:59    Sequencer      INFO         flat_multiset<Hit, detail::CompareGeometryId, void>
+17:24:59    Sequencer      INFO      -> OutputParticles 'particles_simulated':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      Key 'particles_simulated' aliased to 'particles'
+17:24:59    Sequencer      INFO      Key 'particles_simulated' aliased to 'particles_simulated_selected'
+17:24:59    Sequencer      INFO      Add Algorithm 'DigitizationAlgorithm'
+17:24:59    Sequencer      INFO      <- InputHits 'simhits':
+17:24:59    Sequencer      INFO         flat_multiset<Hit, detail::CompareGeometryId, void>
+17:24:59    Sequencer      INFO      -> OutputMeasurements 'measurements':
+17:24:59    Sequencer      INFO         MeasurementContainer
+17:24:59    Sequencer      INFO      -> OutputMeasurementSubset 'measurement_subset':
+17:24:59    Sequencer      INFO         MeasurementSubset
+17:24:59    Sequencer      INFO      -> OutputClusters 'clusters':
+17:24:59    Sequencer      INFO         vector<Cluster>
+17:24:59    Sequencer      INFO      -> OutputMeasurementParticlesMap 'measurement_particles_map':
+17:24:59    Sequencer      INFO         flat_multimap<unsigned int, Barcode, less<unsigned int>, void>
+17:24:59    Sequencer      INFO      -> OutputMeasurementSimHitsMap 'measurement_simhits_map':
+17:24:59    Sequencer      INFO         flat_multimap<unsigned int, unsigned int, less<unsigned int>, void>
+17:24:59    Sequencer      INFO      -> OutputParticleMeasurementsMap 'particle_measurements_map':
+17:24:59    Sequencer      INFO         flat_multimap<Barcode, unsigned int, less<Barcode>, void>
+17:24:59    Sequencer      INFO      -> OutputSimHitMeasurementsMap 'simhit_measurements_map':
+17:24:59    Sequencer      INFO         flat_multimap<unsigned int, unsigned int, less<unsigned int>, void>
+17:24:59    Sequencer      INFO      Add Algorithm 'ParticleSelector'
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_simulated_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      <- InputParticleMeasurementsMap 'particle_measurements_map':
+17:24:59    Sequencer      INFO         flat_multimap<Barcode, unsigned int, less<Barcode>, void>
+17:24:59    Sequencer      INFO      <- InputMeasurements 'measurements':
+17:24:59    Sequencer      INFO         MeasurementContainer
+17:24:59    Sequencer      INFO      -> OutputParticles 'tmp_particles_digitized_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      Key 'tmp_particles_digitized_selected' aliased to 'particles_selected'
+17:24:59    Sequencer      INFO      Key 'tmp_particles_digitized_selected' aliased to 'particles_digitized_selected'
+17:24:59    addSeeding     INFO      Using smeared truth particles for seeding
+17:24:59    Sequencer      INFO      Add Algorithm 'ParticleTrackParamExtractor'
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      -> OutputTrackParameters 'trueparameters':
+17:24:59    Sequencer      INFO         vector<BoundTrackParameters>
+17:24:59    TrackParamet   INFO      Override truth particle hypothesis with ParticleHypothesis{absPdg=mu, mass=0.105658, absCharge=1}
+17:24:59    Sequencer      INFO      Add Algorithm 'TrackParameterSmearing'
+17:24:59    Sequencer      INFO      <- InputTrackParameters 'trueparameters':
+17:24:59    Sequencer      INFO         vector<BoundTrackParameters>
+17:24:59    Sequencer      INFO      -> OutputTrackParameters 'estimatedparameters':
+17:24:59    Sequencer      INFO         vector<BoundTrackParameters>
+17:24:59    Sequencer      INFO      Add Algorithm 'TruthTrackFinder'
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      <- InputParticleMeasurementsMap 'particle_measurements_map':
+17:24:59    Sequencer      INFO         flat_multimap<Barcode, unsigned int, less<Barcode>, void>
+17:24:59    Sequencer      INFO      <- InputMeasurements 'measurements':
+17:24:59    Sequencer      INFO         MeasurementContainer
+17:24:59    Sequencer      INFO      <- InputHits 'simhits':
+17:24:59    Sequencer      INFO         flat_multiset<Hit, detail::CompareGeometryId, void>
+17:24:59    Sequencer      INFO      <- MeasurementSimHitsMap 'measurement_simhits_map':
+17:24:59    Sequencer      INFO         flat_multimap<unsigned int, unsigned int, less<unsigned int>, void>
+17:24:59    Sequencer      INFO      -> OutputProtoTracks 'truth_particle_tracks':
+17:24:59    Sequencer      INFO         vector<small_vector<unsigned int, 3ul, void, void>>
+17:24:59    Sequencer      INFO      Add Algorithm 'TrackFittingAlgorithm'
+17:24:59    Sequencer      INFO      <- InputMeasurements 'measurements':
+17:24:59    Sequencer      INFO         MeasurementContainer
+17:24:59    Sequencer      INFO      <- InputProtoTracks 'truth_particle_tracks':
+17:24:59    Sequencer      INFO         vector<small_vector<unsigned int, 3ul, void, void>>
+17:24:59    Sequencer      INFO      <- InputInitialTrackParameters 'estimatedparameters':
+17:24:59    Sequencer      INFO         vector<BoundTrackParameters>
+17:24:59    Sequencer      INFO      -> OutputTracks 'gx2f_tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      Key 'gx2f_tracks' aliased to 'tracks'
+17:24:59    Sequencer      INFO      Add Algorithm 'TrackTruthMatcher'
+17:24:59    Sequencer      INFO      <- InputTracks 'gx2f_tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      <- InputParticles 'particles':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      <- InputMeasurementParticlesMap 'measurement_particles_map':
+17:24:59    Sequencer      INFO         flat_multimap<unsigned int, Barcode, less<unsigned int>, void>
+17:24:59    Sequencer      INFO      -> OutputTrackParticleMatching 'gx2f_track_particle_matching':
+17:24:59    Sequencer      INFO            map<unsigned int, TrackMatchEntry, less<unsigned int>, allocator<pair<unsigned int const, TrackMatchEntry> > >
+17:24:59    Sequencer      INFO      -> OutputParticleTrackMatching 'gx2f_particle_track_matching':
+17:24:59    Sequencer      INFO            map<Barcode, ParticleMatchEntry, less<Barcode>, allocator<pair<Barcode const, ParticleMatchEntry> > >
+17:24:59    Sequencer      INFO      Key 'gx2f_track_particle_matching' aliased to 'track_particle_matching'
+17:24:59    Sequencer      INFO      Key 'gx2f_particle_track_matching' aliased to 'particle_track_matching'
+17:24:59    Sequencer      INFO      Add Algorithm 'TrackSelector'
+17:24:59    Sequencer      INFO      <- InputTracks 'tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      -> OutputTracks 'selected-tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      Key 'selected-tracks' aliased to 'tracks'
+17:24:59    Sequencer      INFO      Add Writer 'RootTrackStatesWriter'
+17:24:59    Sequencer      INFO      <- InputHandle 'tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      <- InputTrackParticleMatching 'track_particle_matching':
+17:24:59    Sequencer      INFO            map<unsigned int, TrackMatchEntry, less<unsigned int>, allocator<pair<unsigned int const, TrackMatchEntry> > >
+17:24:59    Sequencer      INFO      <- InputSimHits 'simhits':
+17:24:59    Sequencer      INFO         flat_multiset<Hit, detail::CompareGeometryId, void>
+17:24:59    Sequencer      INFO      <- InputMeasurementSimHitsMap 'measurement_simhits_map':
+17:24:59    Sequencer      INFO         flat_multimap<unsigned int, unsigned int, less<unsigned int>, void>
+17:24:59    Sequencer      INFO      Add Writer 'RootTrackSummaryWriter'
+17:24:59    Sequencer      INFO      <- InputHandle 'tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      <- InputTrackParticleMatching 'track_particle_matching':
+17:24:59    Sequencer      INFO            map<unsigned int, TrackMatchEntry, less<unsigned int>, allocator<pair<unsigned int const, TrackMatchEntry> > >
+17:24:59    Sequencer      INFO      Add Writer 'RootTrackParameterPerformanceWriter'
+17:24:59    Sequencer      INFO      <- InputHandle 'tracks':
+17:24:59    Sequencer      INFO            TrackContainer<ConstVectorTrackContainer, ConstVectorMultiTrajectory, shared_ptr>
+17:24:59    Sequencer      INFO      <- InputParticles 'particles_selected':
+17:24:59    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:24:59    Sequencer      INFO      <- InputTrackParticleMatching 'track_particle_matching':
+17:24:59    Sequencer      INFO            map<unsigned int, TrackMatchEntry, less<unsigned int>, allocator<pair<unsigned int const, TrackMatchEntry> > >
+17:24:59    Sequencer      INFO      Processing events [0, 10000)
+17:24:59    Sequencer      INFO      Starting event loop with -1 threads
+17:24:59    Sequencer      INFO        0 context decorators
+17:24:59    Sequencer      INFO        16 sequence elements
+17:24:59    Sequencer      INFO        1 readers
+17:24:59    Sequencer      INFO        10 algorithms
+17:24:59    Sequencer      INFO        5 writers
+17:24:59    Sequencer      INFO      100 / 10000 events processed
+17:24:59    Sequencer      INFO      200 / 10000 events processed
+17:24:59    Sequencer      INFO      300 / 10000 events processed
+17:24:59    Sequencer      INFO      400 / 10000 events processed
+17:24:59    Sequencer      INFO      500 / 10000 events processed
+17:24:59    Sequencer      INFO      600 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      700 / 10000 events processed
+17:24:59    Sequencer      INFO      800 / 10000 events processed
+17:24:59    Sequencer      INFO      900 / 10000 events processed
+17:24:59    Sequencer      INFO      1000 / 10000 events processed
+17:24:59    Sequencer      INFO      1100 / 10000 events processed
+17:24:59    Sequencer      INFO      1200 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      1300 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      1400 / 10000 events processed
+17:24:59    Sequencer      INFO      1500 / 10000 events processed
+17:24:59    Sequencer      INFO      1600 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      1700 / 10000 events processed
+17:24:59    Sequencer      INFO      1800 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      1900 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2000 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2100 / 10000 events processed
+17:24:59    Sequencer      INFO      2200 / 10000 events processed
+17:24:59    Sequencer      INFO      2300 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2400 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2500 / 10000 events processed
+17:24:59    Sequencer      INFO      2600 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2700 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2800 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      2900 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      3000 / 10000 events processed
+17:24:59    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:24:59    Sequencer      INFO      3100 / 10000 events processed
+17:24:59    Sequencer      INFO      3200 / 10000 events processed
+17:25:00    Sequencer      INFO      3300 / 10000 events processed
+17:25:00    Sequencer      INFO      3400 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      3500 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      3600 / 10000 events processed
+17:25:00    Sequencer      INFO      3700 / 10000 events processed
+17:25:00    Sequencer      INFO      3800 / 10000 events processed
+17:25:00    Sequencer      INFO      3900 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      4000 / 10000 events processed
+17:25:00    Sequencer      INFO      4100 / 10000 events processed
+17:25:00    Sequencer      INFO      4200 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      4300 / 10000 events processed
+17:25:00    Sequencer      INFO      4400 / 10000 events processed
+17:25:00    Sequencer      INFO      4500 / 10000 events processed
+17:25:00    Sequencer      INFO      4600 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      4700 / 10000 events processed
+17:25:00    Sequencer      INFO      4800 / 10000 events processed
+17:25:00    Sequencer      INFO      4900 / 10000 events processed
+17:25:00    Sequencer      INFO      5000 / 10000 events processed
+17:25:00    Sequencer      INFO      5100 / 10000 events processed
+17:25:00    Sequencer      INFO      5200 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      5300 / 10000 events processed
+17:25:00    Sequencer      INFO      5400 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      5500 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      5600 / 10000 events processed
+17:25:00    Sequencer      INFO      5700 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      5800 / 10000 events processed
+17:25:00    Sequencer      INFO      5900 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      6000 / 10000 events processed
+17:25:00    Sequencer      INFO      6100 / 10000 events processed
+17:25:00    Sequencer      INFO      6200 / 10000 events processed
+17:25:00    Sequencer      INFO      6300 / 10000 events processed
+17:25:00    Sequencer      INFO      6400 / 10000 events processed
+17:25:00    Sequencer      INFO      6500 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      6600 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      6700 / 10000 events processed
+17:25:00    Sequencer      INFO      6800 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      6900 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      7000 / 10000 events processed
+17:25:00    Sequencer      INFO      7100 / 10000 events processed
+17:25:00    Sequencer      INFO      7200 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      7300 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      7400 / 10000 events processed
+17:25:00    Sequencer      INFO      7500 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      7600 / 10000 events processed
+17:25:00    Sequencer      INFO      7700 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:00    Sequencer      INFO      7800 / 10000 events processed
+17:25:00    Sequencer      INFO      7900 / 10000 events processed
+17:25:00    Sequencer      INFO      8000 / 10000 events processed
+17:25:00    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      8100 / 10000 events processed
+17:25:01    Sequencer      INFO      8200 / 10000 events processed
+17:25:01    Sequencer      INFO      8300 / 10000 events processed
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      8400 / 10000 events processed
+17:25:01    Sequencer      INFO      8500 / 10000 events processed
+17:25:01    Sequencer      INFO      8600 / 10000 events processed
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      8700 / 10000 events processed
+17:25:01    Sequencer      INFO      8800 / 10000 events processed
+17:25:01    Sequencer      INFO      8900 / 10000 events processed
+17:25:01    Sequencer      INFO      9000 / 10000 events processed
+17:25:01    Sequencer      INFO      9100 / 10000 events processed
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      9200 / 10000 events processed
+17:25:01    Sequencer      INFO      9300 / 10000 events processed
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      9400 / 10000 events processed
+17:25:01    Sequencer      INFO      9500 / 10000 events processed
+17:25:01    Sequencer      INFO      9600 / 10000 events processed
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      9700 / 10000 events processed
+17:25:01    Gx2fFitter     INFO      Final fit used unreachable measurements.
+17:25:01    Sequencer      INFO      9800 / 10000 events processed
+17:25:01    Sequencer      INFO      9900 / 10000 events processed
+17:25:01    Sequencer      INFO      10000 / 10000 events processed
+17:25:01    RootParticle   INFO      Wrote particles to tree 'particles' in '/var/tmp/physmon_gen3_nocalo_gen1kill/tmp/tmp2gbkebrk/particles.root'
+17:25:01    RootVertexWr   INFO      Wrote vertices to tree 'vertices' in '/var/tmp/physmon_gen3_nocalo_gen1kill/tmp/tmp2gbkebrk/vertices.root'
+17:25:01    TrackFitting   INFO      Fitted 10000 tracks in 10000 events
+17:25:01    TrackFitting   INFO        Average tracks/event : 1
+17:25:01    TrackFitting   INFO        Average measurements/track : 13.2682
+17:25:01    RootTrackSum   INFO      Wrote parameters of tracks to tree 'tracksummary' in '/var/tmp/physmon_gen3_nocalo_gen1kill/tmp/tmp2gbkebrk/tracksummary_gx2f.root'
+17:25:01    RootTrackPar   INFO      === Track Parameter Performance Summary ===
+17:25:01    RootTrackPar   INFO      Total tracks: 10000
+17:25:01    RootTrackPar   INFO      Total matched tracks: 10000
+17:25:01    RootTrackPar   INFO      Total particles: 10000
+17:25:01    RootTrackPar   INFO      Total matched particles: 10000
+17:25:01    RootTrackPar   INFO      Track efficiency: 100%
+17:25:02    RootTrackPar   WARNING   Fit failures for res_qop_vs_eta: 72.5%
+17:25:02    RootTrackPar   WARNING   Fit failures for res_qop_vs_pT: 92.5%
+17:25:05    RootTrackPar   INFO      Wrote performance plots to '/var/tmp/physmon_gen3_nocalo_gen1kill/tmp/tmp2gbkebrk/performance_gx2f.root:/'
+17:25:05    Sequencer      INFO      Processed 10000 events in 5.802808 s (wall clock)
+17:25:05    Sequencer      INFO      Average time per event: 3.334695 ms/event
+17:25:05    Sequencer      INFO      Timing breakdown:
+| Algorithm                                  | Total Time (ms) | Time/Event (ms) | Fraction |
+|:-------------------------------------------|----------------:|----------------:|---------:|
+| Writer:RootTrackStatesWriter               |        19726.47 |            1.97 |    59.2% |
+| Algorithm:TrackFittingAlgorithm            |         9454.23 |            0.95 |    28.4% |
+| Algorithm:FatrasSimulation                 |         1535.67 |            0.15 |     4.6% |
+| Writer:RootTrackSummaryWriter              |          660.08 |            0.07 |     2.0% |
+| Algorithm:DigitizationAlgorithm            |          575.14 |            0.06 |     1.7% |
+| Writer:RootTrackParameterPerformanceWriter |          412.28 |            0.04 |     1.2% |
+| Writer:RootParticleWriter                  |          247.56 |            0.02 |     0.7% |
+| Reader:EventGenerator                      |          203.75 |            0.02 |     0.6% |
+| Writer:RootVertexWriter                    |          146.05 |            0.01 |     0.4% |
+| Algorithm:HepMC3InputConverter             |          105.30 |            0.01 |     0.3% |
+| Algorithm:TrackTruthMatcher                |           76.36 |            0.01 |     0.2% |
+| Algorithm:TrackSelector                    |           58.77 |            0.01 |     0.2% |
+| Algorithm:TruthTrackFinder                 |           42.58 |            0.00 |     0.1% |
+| Algorithm:TrackParameterSmearing           |           40.91 |            0.00 |     0.1% |
+| Algorithm:ParticleSelector                 |           37.14 |            0.00 |     0.1% |
+| Algorithm:ParticleTrackParamExtractor      |           24.67 |            0.00 |     0.1% |
+| TOTAL                                      |        33346.96 |            3.33 |   100.0% |
+
+Maximum resident set size: 3,212,021,760 bytes
+Elapsed (wall clock) time: 14.07 seconds

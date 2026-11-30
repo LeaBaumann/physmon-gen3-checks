@@ -1,0 +1,4 @@
+# spyral-label: Comparison - Truth Tracking GX2F vs KF
+# spyral-cmd: python3 CI/physmon/workflows/physmon_trackfitting_gx2f_vs_kf.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/trackfitting_gx2f_vs_kf
+time,rss,vms
+48.43,3220332544,0

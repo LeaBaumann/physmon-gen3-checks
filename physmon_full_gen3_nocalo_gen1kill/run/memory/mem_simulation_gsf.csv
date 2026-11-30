@@ -1,0 +1,4 @@
+# spyral-label: Geant4 Sim for GSF
+# spyral-cmd: python3 CI/physmon/workflows/physmon_simulation_gsf.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/simulation_gsf
+time,rss,vms
+224.37,3212443648,0

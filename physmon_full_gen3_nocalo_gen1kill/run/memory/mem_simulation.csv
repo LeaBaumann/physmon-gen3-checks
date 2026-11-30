@@ -1,0 +1,4 @@
+# spyral-label: Simulation
+# spyral-cmd: python3 CI/physmon/workflows/physmon_simulation.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/simulation
+time,rss,vms
+48.01,3217268736,0

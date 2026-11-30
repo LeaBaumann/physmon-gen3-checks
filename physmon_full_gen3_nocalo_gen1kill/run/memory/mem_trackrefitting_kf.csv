@@ -1,0 +1,4 @@
+# spyral-label: Truth Tracking KF refit
+# spyral-cmd: python3 CI/physmon/workflows/physmon_trackrefitting_kf.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/trackrefitting_kf
+time,rss,vms
+18.24,3218141184,0

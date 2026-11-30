@@ -1,0 +1,4 @@
+# spyral-label: Truth Tracking GSF
+# spyral-cmd: python3 CI/physmon/workflows/physmon_trackfitting_gsf.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/trackfitting_gsf
+time,rss,vms
+17.09,3217993728,0

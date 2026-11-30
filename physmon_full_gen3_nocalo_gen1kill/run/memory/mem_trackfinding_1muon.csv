@@ -1,0 +1,4 @@
+# spyral-label: CKF single muon
+# spyral-cmd: python3 CI/physmon/workflows/physmon_trackfinding_1muon.py /var/tmp/physmon_gen3_nocalo_gen1kill/data/trackfinding_1muon
+time,rss,vms
+26.74,3213713408,0

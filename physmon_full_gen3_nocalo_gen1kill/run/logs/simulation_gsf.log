@@ -1,0 +1,1140 @@
+DD4hep           WARN  ++ STD conditions NOT defined by client. NTP defaults taken.
+Detector         WARN  +++ Object 'compact_checksum' is already defined. New value will be ignored
+Detector         WARN  +++ Object 'compact_checksum' is already defined. New value will be ignored
+Detector         WARN  +++ Object 'compact_checksum' is already defined. New value will be ignored
+17:20:41    DD4hepDetect   INFO      OpenDataDetector construct
+17:20:41    DD4hepDetect   INFO      Beampipe element found: BeamPipe
+17:20:41    DD4hepDetect   INFO      Converting barrel-endcap assembly from element: Pixels
+17:20:41    DD4hepDetect   INFO      Converting barrel-endcap assembly from element: ShortStrips
+17:20:42    DD4hepDetect   INFO      Converting barrel-endcap assembly from element: LongStrips
+17:20:42    DD4hepDetect   INFO      [Root]: Building tracking geometry from blueprint tree
+17:20:42    Sequencer      INFO      Create Sequencer (single-threaded)
+17:20:42    Sequencer      INFO      FPE tracking is disabled based on environment variable ACTS_SEQUENCER_DISABLE_FPEMON
+17:20:42    Sequencer      INFO      Add Reader 'EventGenerator'
+17:20:42    Sequencer      INFO      -> OutputEvent 'particle_gun_event':
+17:20:42    Sequencer      INFO         shared_ptr<HepMC3::GenEvent>
+17:20:42    Sequencer      INFO      Add Algorithm 'HepMC3InputConverter'
+17:20:42    Sequencer      INFO      <- InputEvent 'particle_gun_event':
+17:20:42    Sequencer      INFO         shared_ptr<HepMC3::GenEvent>
+17:20:42    Sequencer      INFO      -> OutputParticles 'particles_generated':
+17:20:42    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:20:42    Sequencer      INFO      -> OutputVertices 'vertices_generated':
+17:20:42    Sequencer      INFO         flat_set<SimVertex, detail::CompareVertexId, void>
+17:20:42    Sequencer      INFO      Key 'particles_generated' aliased to 'particles'
+17:20:42    Sequencer      INFO      Key 'vertices_generated' aliased to 'vertices_truth'
+17:20:42    Sequencer      INFO      Key 'particles_generated' aliased to 'particles_generated_selected'
+<<< Geant4 Physics List simulation engine: FTFP_BERT
+
+
+**************************************************************
+ Geant4 version Name: geant4-11-04-patch-02 [MT]   (12-June-2026)
+                       Copyright : Geant4 Collaboration
+                      References : NIM A 506 (2003), 250-303
+                                 : IEEE-TNS 53 (2006), 270-278
+                                 : NIM A 835 (2016), 186-225
+                             WWW : http://geant4.org/
+**************************************************************
+
+Geant4VolumeManager       +++ Populating Geant4 volume manager.
+Geant4VolumeManager       +++ Geant4 volume manager populated with 22856 sensitive path entries.
+17:20:42    Geant4Simula   INFO      Setting ACTS configured field to Geant4.
+ G4ChordFinder: stepperDriverId: 2
+17:20:42    Geant4Simula   INFO      Remapping selected volumes from Geant4 to Acts::Surface::GeometryID
+17:20:42    SensitiveSur   INFO      Number of overall sensitive surfaces: 18824
+17:20:42    SensitiveSur   INFO      Number of mapped volume->surface mappings: 18824
+17:20:42    SensitiveSur   INFO      Number of sensitive surfaces that are not mapped: 0
+17:20:42    SensitiveSur   INFO      Number of G4 volumes without a matching Surface: 2304
+17:20:42    Sequencer      INFO      Add Algorithm 'Geant4Simulation'
+17:20:42    Sequencer      INFO      <- InputParticles 'particles_generated_selected':
+17:20:42    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:20:42    Sequencer      INFO      -> OutputParticles 'particles_simulated':
+17:20:42    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:20:42    Sequencer      INFO      -> OutputSimHIts 'simhits':
+17:20:42    Sequencer      INFO         flat_multiset<Hit, detail::CompareGeometryId, void>
+17:20:42    Sequencer      INFO      Key 'particles_simulated' aliased to 'particles'
+17:20:42    Sequencer      INFO      Key 'particles_simulated' aliased to 'particles_simulated_selected'
+17:20:42    Sequencer      INFO      Add Writer 'RootParticleWriter'
+17:20:42    Sequencer      INFO      <- InputHandle 'particles_simulated':
+17:20:42    Sequencer      INFO         flat_set<SimParticle, detail::CompareParticleId, void>
+17:20:42    Sequencer      INFO      Add Writer 'RootSimHitWriter'
+17:20:42    Sequencer      INFO      <- InputHandle 'simhits':
+17:20:42    Sequencer      INFO         flat_multiset<Hit, detail::CompareGeometryId, void>
+17:20:42    Sequencer      INFO      Processing events [0, 10000)
+17:20:42    Sequencer      INFO      Starting event loop with 1 threads
+17:20:42    Sequencer      INFO        0 context decorators
+17:20:42    Sequencer      INFO        5 sequence elements
+17:20:42    Sequencer      INFO        1 readers
+17:20:42    Sequencer      INFO        2 algorithms
+17:20:42    Sequencer      INFO        2 writers
+### Adding tracking cuts for neutron  TimeCut(ns)= 10000  KinEnergyCut(MeV)= 0
+17:20:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:53    Sequencer      INFO      100 / 10000 events processed
+17:20:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Sequencer      INFO      200 / 10000 events processed
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Sequencer      INFO      300 / 10000 events processed
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:20:59    Sequencer      INFO      400 / 10000 events processed
+17:21:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:02    Sequencer      INFO      500 / 10000 events processed
+17:21:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:04    Sequencer      INFO      600 / 10000 events processed
+17:21:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:06    Sequencer      INFO      700 / 10000 events processed
+17:21:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:08    Sequencer      INFO      800 / 10000 events processed
+17:21:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:10    Sequencer      INFO      900 / 10000 events processed
+17:21:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:12    Sequencer      INFO      1000 / 10000 events processed
+17:21:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:15    Sequencer      INFO      1100 / 10000 events processed
+17:21:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Sequencer      INFO      1200 / 10000 events processed
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:18    Sequencer      INFO      1300 / 10000 events processed
+17:21:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:20    Sequencer      INFO      1400 / 10000 events processed
+17:21:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:23    Sequencer      INFO      1500 / 10000 events processed
+17:21:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Sequencer      INFO      1600 / 10000 events processed
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:27    Sequencer      INFO      1700 / 10000 events processed
+17:21:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:29    Sequencer      INFO      1800 / 10000 events processed
+17:21:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:31    Sequencer      INFO      1900 / 10000 events processed
+17:21:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:33    Sequencer      INFO      2000 / 10000 events processed
+17:21:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:35    Sequencer      INFO      2100 / 10000 events processed
+17:21:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:38    Sequencer      INFO      2200 / 10000 events processed
+17:21:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:40    Sequencer      INFO      2300 / 10000 events processed
+17:21:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:42    Sequencer      INFO      2400 / 10000 events processed
+17:21:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:44    Sequencer      INFO      2500 / 10000 events processed
+17:21:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:46    Sequencer      INFO      2600 / 10000 events processed
+17:21:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Sequencer      INFO      2700 / 10000 events processed
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:50    Sequencer      INFO      2800 / 10000 events processed
+17:21:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:52    Sequencer      INFO      2900 / 10000 events processed
+17:21:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:54    Sequencer      INFO      3000 / 10000 events processed
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Sequencer      INFO      3100 / 10000 events processed
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:58    Sequencer      INFO      3200 / 10000 events processed
+17:21:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:21:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:00    Sequencer      INFO      3300 / 10000 events processed
+17:22:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:02    Sequencer      INFO      3400 / 10000 events processed
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:05    Sequencer      INFO      3500 / 10000 events processed
+17:22:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:07    Sequencer      INFO      3600 / 10000 events processed
+17:22:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Sequencer      INFO      3700 / 10000 events processed
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:11    Sequencer      INFO      3800 / 10000 events processed
+17:22:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:13    Sequencer      INFO      3900 / 10000 events processed
+17:22:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:15    Sequencer      INFO      4000 / 10000 events processed
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:17    Sequencer      INFO      4100 / 10000 events processed
+17:22:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:19    Sequencer      INFO      4200 / 10000 events processed
+17:22:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:21    Sequencer      INFO      4300 / 10000 events processed
+17:22:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:23    Sequencer      INFO      4400 / 10000 events processed
+17:22:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:26    Sequencer      INFO      4500 / 10000 events processed
+17:22:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Sequencer      INFO      4600 / 10000 events processed
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Sequencer      INFO      4700 / 10000 events processed
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:32    Sequencer      INFO      4800 / 10000 events processed
+17:22:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Sequencer      INFO      4900 / 10000 events processed
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:36    Sequencer      INFO      5000 / 10000 events processed
+17:22:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:38    Sequencer      INFO      5100 / 10000 events processed
+17:22:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:40    Sequencer      INFO      5200 / 10000 events processed
+17:22:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:42    Sequencer      INFO      5300 / 10000 events processed
+17:22:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:44    Sequencer      INFO      5400 / 10000 events processed
+17:22:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:46    Sequencer      INFO      5500 / 10000 events processed
+17:22:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:49    Sequencer      INFO      5600 / 10000 events processed
+17:22:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:51    Sequencer      INFO      5700 / 10000 events processed
+17:22:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:53    Sequencer      INFO      5800 / 10000 events processed
+17:22:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:55    Sequencer      INFO      5900 / 10000 events processed
+17:22:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Sequencer      INFO      6000 / 10000 events processed
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:59    Sequencer      INFO      6100 / 10000 events processed
+17:22:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:22:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:01    Sequencer      INFO      6200 / 10000 events processed
+17:23:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:03    Sequencer      INFO      6300 / 10000 events processed
+17:23:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:05    Sequencer      INFO      6400 / 10000 events processed
+17:23:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:07    Sequencer      INFO      6500 / 10000 events processed
+17:23:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:10    Sequencer      INFO      6600 / 10000 events processed
+17:23:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:12    Sequencer      INFO      6700 / 10000 events processed
+17:23:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Sequencer      INFO      6800 / 10000 events processed
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:16    Sequencer      INFO      6900 / 10000 events processed
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:18    Sequencer      INFO      7000 / 10000 events processed
+17:23:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:19    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:20    Sequencer      INFO      7100 / 10000 events processed
+17:23:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:20    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:21    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:22    Sequencer      INFO      7200 / 10000 events processed
+17:23:22    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:23    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Sequencer      INFO      7300 / 10000 events processed
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:24    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:25    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Sequencer      INFO      7400 / 10000 events processed
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:26    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:27    Sequencer      INFO      7500 / 10000 events processed
+17:23:27    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:28    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:29    Sequencer      INFO      7600 / 10000 events processed
+17:23:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:29    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:30    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:31    Sequencer      INFO      7700 / 10000 events processed
+17:23:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:31    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:32    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:33    Sequencer      INFO      7800 / 10000 events processed
+17:23:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:33    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:34    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:35    Sequencer      INFO      7900 / 10000 events processed
+17:23:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:35    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:36    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:37    Sequencer      INFO      8000 / 10000 events processed
+17:23:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:37    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:38    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:39    Sequencer      INFO      8100 / 10000 events processed
+17:23:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:39    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:40    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Sequencer      INFO      8200 / 10000 events processed
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:41    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:42    Sequencer      INFO      8300 / 10000 events processed
+17:23:42    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:43    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:44    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:44    Sequencer      INFO      8400 / 10000 events processed
+17:23:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:45    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:46    Sequencer      INFO      8500 / 10000 events processed
+17:23:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:46    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:47    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:48    Sequencer      INFO      8600 / 10000 events processed
+17:23:48    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:49    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:50    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:50    Sequencer      INFO      8700 / 10000 events processed
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:51    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:52    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:53    Sequencer      INFO      8800 / 10000 events processed
+17:23:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:53    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:54    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:55    Sequencer      INFO      8900 / 10000 events processed
+17:23:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:55    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:56    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:57    Sequencer      INFO      9000 / 10000 events processed
+17:23:57    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:58    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:59    Sequencer      INFO      9100 / 10000 events processed
+17:23:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:23:59    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:00    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:01    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:01    Sequencer      INFO      9200 / 10000 events processed
+17:24:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:02    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:03    Sequencer      INFO      9300 / 10000 events processed
+17:24:03    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:04    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:05    Sequencer      INFO      9400 / 10000 events processed
+17:24:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:05    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:06    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:07    Sequencer      INFO      9500 / 10000 events processed
+17:24:07    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:08    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:09    Sequencer      INFO      9600 / 10000 events processed
+17:24:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:09    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:10    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:11    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:12    Sequencer      INFO      9700 / 10000 events processed
+17:24:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:12    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:13    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Sequencer      INFO      9800 / 10000 events processed
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:14    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:15    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:16    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:16    Sequencer      INFO      9900 / 10000 events processed
+17:24:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:17    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:18    Geant4Simula   WARNING   Hit buffer not empty after track
+17:24:18    Sequencer      INFO      10000 / 10000 events processed
+17:24:18    RootParticle   INFO      Wrote particles to tree 'particles' in '/var/tmp/physmon_gen3_nocalo_gen1kill/data/simulation_gsf/simulation/particles_simulation.root'
+17:24:18    Sequencer      INFO      Processed 10000 events in 215.837299 s (wall clock)
+17:24:18    Sequencer      INFO      Average time per event: 21.535793 ms/event
+17:24:18    Sequencer      INFO      Timing breakdown:
+| Algorithm                      | Total Time (ms) | Time/Event (ms) | Fraction |
+|:-------------------------------|----------------:|----------------:|---------:|
+| Algorithm:Geant4Simulation     |       213733.43 |           21.37 |    99.2% |
+| Writer:RootParticleWriter      |          857.76 |            0.09 |     0.4% |
+| Reader:EventGenerator          |          326.88 |            0.03 |     0.2% |
+| Writer:RootSimHitWriter        |          240.46 |            0.02 |     0.1% |
+| Algorithm:HepMC3InputConverter |          199.40 |            0.02 |     0.1% |
+| TOTAL                          |       215357.93 |           21.54 |   100.0% |
+
+Simulation complete. Output files:
+  - /var/tmp/physmon_gen3_nocalo_gen1kill/data/simulation_gsf/simulation/particles_simulation.root
+  - /var/tmp/physmon_gen3_nocalo_gen1kill/data/simulation_gsf/simulation/hits.root
+Maximum resident set size: 3,212,443,648 bytes
+Elapsed (wall clock) time: 224.37 seconds
