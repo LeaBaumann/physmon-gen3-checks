@@ -72,6 +72,67 @@ browser) and `simulation.log`.
   root of this repository (needs `uproot`, `numpy`, `matplotlib`; reads only
   the `particles_*_hist.root` files of the variant folders).
 
+## Full physmon with both changes: histograms before and after
+
+The complete physmon was rerun on `00c67c41f` with both changes at once
+(collector bins set to vacuum, Geant4 kill volume with the Gen1 extent; patch
+[`inputs/variant_full_physmon.patch`](inputs/variant_full_physmon.patch)) and
+compared histogram by histogram with the CI physmon of the same commit. Both
+are compared by histcmp against the same Gen1 CI references.
+
+| Report | failed before | failed now |
+|---|---|---|
+| Particles Geant4 | 20/20 | **0/20** |
+| Particles Fatras (particle gun) | 19/20 | 12/20 |
+| Particles ttbar (Fatras) | 0/17 | 0/17 |
+| Vertices ttbar | 0/6 | 0/6 |
+
+Below: every histogram that failed before and passes now, as plotted by
+histcmp (monitored vs. Gen1 reference, ratio below). Left: CI run, right: the
+new run. The reconstruction reports and how the run was made are in
+[`physmon_full_gen3_nocalo_gen1kill/`](physmon_full_gen3_nocalo_gen1kill/README.md).
+
+### Fatras (particle gun)
+
+7 of 19 failed histograms pass now.
+
+| histogram | before: CI, Gen3 as in the PR | now: without collector material, Gen1 kill volume |
+|---|---|---|
+| `outcome` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/outcome.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/outcome.svg" width="420"> |
+| `px` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/px.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/px.svg" width="420"> |
+| `py` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/py.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/py.svg" width="420"> |
+| `pz` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/pz.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/pz.svg" width="420"> |
+| `q` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/q.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/q.svg" width="420"> |
+| `vx` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/vx.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/vx.svg" width="420"> |
+| `vy` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/old/vy.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_fatras/new/vy.svg" width="420"> |
+
+### Geant4
+
+20 of 20 failed histograms pass now.
+
+| histogram | before: CI, Gen3 as in the PR | now: without collector material, Gen1 kill volume |
+|---|---|---|
+| `e_loss` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/e_loss.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/e_loss.svg" width="420"> |
+| `eta` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/eta.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/eta.svg" width="420"> |
+| `m` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/m.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/m.svg" width="420"> |
+| `number_of_hits` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/number_of_hits.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/number_of_hits.svg" width="420"> |
+| `outcome` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/outcome.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/outcome.svg" width="420"> |
+| `p` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/p.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/p.svg" width="420"> |
+| `phi` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/phi.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/phi.svg" width="420"> |
+| `pt` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/pt.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/pt.svg" width="420"> |
+| `px` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/px.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/px.svg" width="420"> |
+| `py` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/py.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/py.svg" width="420"> |
+| `pz` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/pz.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/pz.svg" width="420"> |
+| `q` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/q.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/q.svg" width="420"> |
+| `q_over_p` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/q_over_p.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/q_over_p.svg" width="420"> |
+| `theta` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/theta.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/theta.svg" width="420"> |
+| `total_l0` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/total_l0.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/total_l0.svg" width="420"> |
+| `total_x0` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/total_x0.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/total_x0.svg" width="420"> |
+| `vt` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/vt.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/vt.svg" width="420"> |
+| `vx` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/vx.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/vx.svg" width="420"> |
+| `vy` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/vy.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/vy.svg" width="420"> |
+| `vz` | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/old/vz.svg" width="420"> | <img src="physmon_full_gen3_nocalo_gen1kill/plots/particles_geant4/new/vz.svg" width="420"> |
+
 ## How the variants were produced
 
 All variants start from `gen3-default` at `dd259a4dc`. The local changes
